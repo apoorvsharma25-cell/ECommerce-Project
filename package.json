@@ -1,0 +1,27 @@
+{
+  "name": "ecommerce-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/apoorvsharma25-cell/ECommerce-Project#readme",
+  "bugs": {
+    "url": "https://github.com/apoorvsharma25-cell/ECommerce-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apoorvsharma25-cell/ECommerce-Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.3",
+    "nodemon": "^3.1.14"
+  }
+}
